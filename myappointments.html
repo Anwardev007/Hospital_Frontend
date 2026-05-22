@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Appointments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="appointment.html">Book Appointment</a>
+            <a href="myappointments.html">My Appointments</a>
+            <a href="contact.html">Contact</a>
+
+            <!-- USER INFO -->
+            <span class="user-section">
+                <span id="userName" style="margin-left:15px; font-weight:600;"></span>
+                <button id="logoutBtn" style="display:none;">Logout</button>
+            </span>
+
+        </nav>
+
+        <h1>My Appointments</h1>
+    </header>
+
+
+    <section class="container">
+
+        <div class="appointment-header">
+            <h2>Your Booked Appointments</h2>
+            <p>Below is the list of your scheduled doctor visits.</p>
+        </div>
+
+
+        <div class="table-container">
+
+            <table class="appointment-table">
+
+                <thead>
+                    <tr>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="appointmentTable">
+                </tbody>
+
+            </table>
+            <!-- EDIT FORM (HIDDEN BY DEFAULT) -->
+
+            <div id="editSection" class="container" style="display:none; margin-top:30px;">
+
+                <h2 style="margin-top: 10px;">Edit Appointment</h2>
+
+                <form id="editForm">
+
+                    <input type="hidden" id="editId">
+
+                    <label>Doctor</label>
+                    <select id="editDoctor">
+                        <option>Dr. Ahmed - Cardiologist</option>
+                        <option>Dr. Sarah - Neurologist</option>
+                        <option>Dr. Ali - General Physician</option>
+                    </select>
+
+                    <label>Date</label>
+                    <input type="date" id="editDate">
+
+                    <label>Time</label>
+                    <input type="time" id="editTime">
+
+                    <label>Symptoms</label>
+                    <textarea id="editSymptoms"></textarea>
+
+                    <button type="submit">Update Appointment</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <div id="emptyAppointments" class="empty-message">
+            You have no appointments yet.
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Hospital System</h3>
+                <p>Providing quality healthcare with modern technology.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="appointment.html">Book Appointment</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: hospital@example.com</p>
+                <p>Phone: +44 20 7123 4567</p>
+                <p>Address: Birmingham, UK</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Hospital Patient Management System
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

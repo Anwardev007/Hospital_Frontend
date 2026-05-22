@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Patient Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="appointment.html">Book Appointment</a>
+            <a href="myappointments.html">My Appointments</a>
+            <a href="contact.html">Contact</a>
+
+            <!-- USER INFO -->
+            <span class="user-section">
+                <span id="userName" style="margin-left:15px; font-weight:600;"></span>
+                <button id="logoutBtn" style="display:none;">Logout</button>
+            </span>
+
+        </nav>
+        <h1>Patient Registration</h1>
+    </header>
+
+    <section class="container">
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name">
+
+            <label>Email</label>
+            <input type="email" id="email">
+
+            <label>Password</label>
+            <input type="password" id="password">
+
+            <label>Age</label>
+            <input type="number" id="age">
+
+            <label>Gender</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+
+            <label>Blood Group</label>
+            <select id="bloodGroup">
+                <option value="">Select</option>
+                <option>A+</option>
+                <option>B+</option>
+                <option>O+</option>
+                <option>AB+</option>
+            </select>
+
+            <label>
+                <input type="checkbox" id="terms">
+                Agree to hospital policies
+            </label>
+
+            <button type="submit">Register</button>
+
+            <p class="error" id="errorMessage"></p>
+
+        </form>
+
+    </section>
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Hospital System</h3>
+                <p>Providing quality healthcare with modern technology.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="appointment.html">Book Appointment</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: hospital@example.com</p>
+                <p>Phone: +44 20 7123 4567</p>
+                <p>Address: Birmingham, UK</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Hospital Patient Management System
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Book Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="appointment.html">Book Appointment</a>
+            <a href="myappointments.html">My Appointments</a>
+            <a href="contact.html">Contact</a>
+
+            <!-- USER INFO -->
+            <span class="user-section">
+                <span id="userName" style="margin-left:15px; font-weight:600;"></span>
+                <button id="logoutBtn" style="display:none;">Logout</button>
+            </span>
+
+        </nav>
+
+        <h1>Book Your Appointment</h1>
+    </header>
+
+
+    <section class="container">
+
+        <div class="appointment-header">
+            <h2>Schedule a Doctor Visit</h2>
+            <p>Please fill the form below to book an appointment.</p>
+        </div>
+
+
+        <!-- Doctor Preview Cards -->
+
+        <div class="doctor-preview">
+
+            <div class="doctor-card">
+                <h3>Dr. Ahmed</h3>
+                <p>Cardiologist</p>
+            </div>
+
+            <div class="doctor-card">
+                <h3>Dr. Sarah</h3>
+                <p>Neurologist</p>
+            </div>
+
+            <div class="doctor-card">
+                <h3>Dr. Ali</h3>
+                <p>General Physician</p>
+            </div>
+
+        </div>
+
+
+        <form id="appointmentForm">
+
+            <label>Select Doctor</label>
+            <select id="doctor">
+                <option value="">Choose Doctor</option>
+                <option>Dr. Ahmed - Cardiologist</option>
+                <option>Dr. Sarah - Neurologist</option>
+                <option>Dr. Ali - General Physician</option>
+            </select>
+
+            <label>Appointment Date</label>
+            <input type="date" id="date">
+
+            <label>Available Time Slots</label>
+            <select id="time">
+                <option value="">Select Time</option>
+            </select>
+
+            <label>Symptoms</label>
+            <textarea id="symptoms" placeholder="Describe your symptoms..."></textarea>
+
+            <button type="submit">Book Appointment</button>
+
+            <p class="error" id="appointmentError"></p>
+
+            <p class="success" id="appointmentSuccess"></p>
+
+        </form>
+
+    </section>
+    <!-- FOOTER -->
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Hospital System</h3>
+                <p>Providing quality healthcare with modern technology.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="appointment.html">Book Appointment</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: hospital@example.com</p>
+                <p>Phone: +44 20 7123 4567</p>
+                <p>Address: Birmingham, UK</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Hospital Patient Management System
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Contact Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="appointment.html">Book Appointment</a>
+            <a href="myappointments.html">My Appointments</a>
+            <a href="contact.html">Contact</a>
+
+            <!-- USER INFO -->
+            <span class="user-section">
+                <span id="userName" style="margin-left:15px; font-weight:600;"></span>
+                <button id="logoutBtn" style="display:none;">Logout</button>
+            </span>
+
+        </nav>
+
+        <h1>Contact Hospital</h1>
+    </header>
+
+
+    <section class="container">
+
+        <div class="contact-header">
+            <h2>Get in Touch</h2>
+            <p>If you have any questions, feel free to contact us.</p>
+        </div>
+
+
+        <!-- CONTACT INFO -->
+
+        <div class="contact-info">
+
+            <div class="info-card">
+                <h3>📞 Phone</h3>
+                <p>+92 300 0000000</p>
+            </div>
+
+            <div class="info-card">
+                <h3>📧 Email</h3>
+                <p>hospital@example.com</p>
+            </div>
+
+            <div class="info-card">
+                <h3>📍 Address</h3>
+                <p>Lahore, Pakistan</p>
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <form id="contactForm">
+
+            <label>Name</label>
+            <input type="text" id="contactName" placeholder="Enter your name">
+
+            <label>Message</label>
+            <textarea id="message" placeholder="Write your message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <p class="success" id="contactSuccess"></p>
+
+        </form>
+
+
+        <!-- MAP SECTION -->
+
+
+
+    </section>
+
+    <!-- MAP SECTION -->
+
+    <section class="map-section">
+
+        <h2>Find Our Hospital</h2>
+
+        <iframe src="https://www.google.com/maps?q=Birmingham+UK&output=embed" loading="lazy" allowfullscreen>
+        </iframe>
+
+    </section>
+    <!-- FOOTER -->
+
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Hospital System</h3>
+                <p>Providing quality healthcare with modern technology.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="appointment.html">Book Appointment</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: hospital@example.com</p>
+                <p>Phone: +44 20 7123 4567</p>
+                <p>Address: Birmingham, UK</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Hospital Patient Management System
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

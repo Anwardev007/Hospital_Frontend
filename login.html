@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Patient Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="appointment.html">Book Appointment</a>
+            <a href="myappointments.html">My Appointments</a>
+            <a href="contact.html">Contact</a>
+
+            <!-- USER INFO -->
+            <span class="user-section">
+                <span id="userName" style="margin-left:15px; font-weight:600;"></span>
+                <button id="logoutBtn" style="display:none;">Logout</button>
+            </span>
+
+        </nav>
+        <h1>Patient Login</h1>
+    </header>
+
+    <section class="container">
+
+        <section class="container">
+
+            <form id="loginForm">
+
+                <label>Email</label>
+                <input type="email" id="loginEmail" placeholder="Enter your email">
+
+                <label>Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password">
+
+                <button type="submit">Login</button>
+
+                <p class="error" id="loginError"></p>
+
+                <!-- REGISTER LINK -->
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="register.html">Register here</a>
+                </p>
+
+            </form>
+
+        </section>
+
+    </section>
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Hospital System</h3>
+                <p>Providing quality healthcare with modern technology.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="appointment.html">Book Appointment</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: hospital@example.com</p>
+                <p>Phone: +44 20 7123 4567</p>
+                <p>Address: Birmingham, UK</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Hospital Patient Management System
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
